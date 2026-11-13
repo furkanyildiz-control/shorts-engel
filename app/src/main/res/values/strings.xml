@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shorts Engel</string>
+    <string name="service_desc">YouTube\'da Shorts açıldığında sizi otomatik geri götürür. İnternet izni yoktur, hiçbir veri toplamaz veya göndermez. Yalnızca YouTube uygulamasını izler.</string>
+    <color name="ikon_arka">#1E1E24</color>
+</resources>
